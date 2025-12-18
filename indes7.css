@@ -1,0 +1,123 @@
+.main{
+    height: 550px;
+    width: 1250px;
+    background-color: aqua;
+    border-radius: 20px;
+    /* margin: 20px; */
+    background-image: url(https://images.pexels.com/photos/695644/pexels-photo-695644.jpeg);
+    background-size: cover;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    backdrop-filter: blur(5px);
+    border: 2px solid white;
+}
+/* .main2{
+    height: 500px;
+    width: 100%;
+    background-color: aqua;
+} */
+
+.box1{
+height: 450px;
+width: 420px;
+/* background-color: rgba(233, 210, 210, 0.274); */
+border-radius: 20px;
+backdrop-filter:blur(5px);
+margin-right: 200px;
+}
+    
+   
+
+.box2{
+    height: 40px;
+    width: 100%;
+    /* background-color: bisque; */
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+.box3{
+    height: 400px;
+    width: 500px;
+    /* background-color: brown; */
+    position: absolute;
+    right: 780px;
+    top: 60px;
+    /* background-image: url(image.png);
+    background-size: cover; */
+}
+.had1{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    margin-left: 80px;
+    font-weight: bolder;
+    font-size: 25px;
+    margin-left: 50px;
+}
+
+
+    
+.abc1{
+    border-radius: 8px;
+    width: 318px;
+    height: 40px;
+    border: none;
+    position: absolute;
+    left: 50px;
+
+}
+.abc2{
+     border-radius: 8px;
+    width: 318px;
+    height: 40px;
+    border: none;
+    position: absolute;
+    left: 50px;
+    top: 120px;
+}
+.abc3{
+     border-radius: 8px;
+    position: absolute;
+    left: 50px;
+    top: 130px;
+    width: 318px;
+    height: 40px;
+    border: none;
+}
+   
+
+/* .had{
+margin-top: 40px;
+font-weight: lighter;
+} */
+.main1{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+.smallbox1{
+    height: 40px;
+    width: 100px;
+    background-color: white;
+    border-radius: 10px;
+}
+.smallbox2{
+    height: 40px;
+    width: 100px;
+    background-color: white;
+    border-radius: 10px;
+}
+.smallbox3{
+    height: 40px;
+    width: 100px;
+    background-color: white;
+    border-radius: 10px;
+}
+img{
+    height: 130px;
+    width: 130px;
+    mix-blend-mode: lighten;
+    margin-left: 150px;
+    margin-top: -10px;
+}
+
